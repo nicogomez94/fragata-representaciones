@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo preliminar de instrumental e insumos veterinarios de Frágata Representaciones.">
+  <meta property="og:title" content="Catálogo | Frágata Representaciones">
+  <title>Catálogo | Frágata Representaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="catalogo">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html" aria-label="Frágata Representaciones, inicio"><span class="brand-mark">FR</span><span class="brand-copy"><strong>Frágata</strong><small>Representaciones</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal"><a href="index.html" data-nav="inicio">Inicio</a><a href="productos.html" data-nav="productos">Categorías</a><a href="catalogo.html" data-nav="catalogo">Catálogo</a><a href="empresa.html" data-nav="empresa">Empresa</a><a href="contacto.html" data-nav="contacto">Contacto</a></nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="catalog-hero">
+      <div class="container catalog-hero-inner fade-in">
+        <span class="eyebrow light"><i class="fa-solid fa-box-open"></i> Catálogo preliminar</span>
+        <h1>Productos para el trabajo veterinario y rural</h1>
+        <p>Una primera selección de instrumental e insumos disponibles. Consultanos por presentación, stock y condiciones de venta.</p>
+        <a class="button button-accent" href="#listado">Explorar productos <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="listado">
+      <div class="container">
+        <div class="catalog-toolbar fade-in">
+          <div><span class="eyebrow">Selección Frágata</span><h2>Catálogo de productos</h2></div>
+          <span class="catalog-count"><strong id="product-count">39</strong> artículos</span>
+        </div>
+        <div class="catalog-note fade-in"><i class="fa-solid fa-circle-info"></i><span>Los nombres y descripciones son orientativos. La clasificación comercial definitiva se completará próximamente.</span></div>
+        <div class="product-catalog" id="product-catalog" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="cta-section fade-in"><div class="container cta-inner"><div><span class="eyebrow light">Atención directa</span><h2>¿Necesitás varios artículos?</h2><p>Mandanos tu lista y te ayudamos a preparar el pedido.</p></div><a class="button button-accent" href="https://wa.me/?text=Hola%20Fr%C3%A1gata%2C%20quisiera%20consultar%20por%20varios%20art%C3%ADculos%20del%20cat%C3%A1logo." target="_blank" rel="noopener">Enviar mi consulta <i class="fa-brands fa-whatsapp"></i></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand brand-footer" href="index.html"><span class="brand-mark">FR</span><span class="brand-copy"><strong>Frágata</strong><small>Representaciones</small></span></a><p>Distribución mayorista de productos veterinarios y del campo.</p></div><div><strong>Navegación</strong><a href="catalogo.html">Catálogo</a><a href="empresa.html">Empresa</a><a href="contacto.html">Contacto</a></div><div><strong>Seguinos</strong><a href="https://www.instagram.com/fragatarepresentaciones/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a></div></div><div class="container footer-bottom"><span>© <span data-year></span> Frágata Representaciones</span><span>Catálogo preliminar · Información a confirmar</span></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/?text=Hola%20Fr%C3%A1gata%2C%20quisiera%20consultar%20por%20el%20cat%C3%A1logo." target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Consultar</span></a>
+  <script src="main.js"></script>
+  <script src="catalogo.js"></script>
+</body>
+</html>
